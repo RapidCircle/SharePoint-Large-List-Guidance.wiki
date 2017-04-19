@@ -1,0 +1,2 @@
+The List View Lookup Threshold places restrictions on the number of “Lookup” columns that you can display in a single view. It does this for the same reason limits are placed on the number of items in a view, ensuring expensive operations don’t impact other users.
+You can only display up to 12 lookup columns in a single view. There is no workaround to this limitation when we moving to SharePoint Online, with the only option being to break the view down into multiple views. 
