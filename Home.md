@@ -1,3 +1,5 @@
+![Rapid Circle](logo.png "Rapid Circle")
+
 ## Working with Large Lists ##
 By default, SharePoint places restrictions on the use of lists and libraries that contain more than 5,000 items or documents ("large lists"). It does this through enforced thresholds, that are designed to protect the overall service, by preventing the execution of expensive backend queries. 
 
