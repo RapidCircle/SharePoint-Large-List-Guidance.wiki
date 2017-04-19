@@ -1,4 +1,4 @@
-![Rapid Circle](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/logo.png "Rapid Circle")
+<img src="https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/logo.png" alt="Drawing" style="width: 75px;"/>
 
 ## Working with Large Lists ##
 By default, SharePoint places restrictions on the use of lists and libraries that contain more than 5,000 items or documents ("large lists"). It does this through enforced thresholds, that are designed to protect the overall service, by preventing the execution of expensive backend queries. 
