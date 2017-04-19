@@ -1,5 +1,5 @@
 # Table Of Contents
-[Home](wiki)
+[Home](/)
 
 [How Do I Know If I’ll Require This?](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/How-do-I-know-if-I%E2%80%99ll-require-this-library)
 
