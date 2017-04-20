@@ -1,15 +1,9 @@
 # Table Of Contents
-[Home]()
+[Home](Home)
 
-<<<<<<< Updated upstream
-[How Do I Know If I’ll Require This?](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/How-do-I-know-if-I'm-hitting-a-threshold)
-
-[List View Lookup Threshold](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/List-View-Lookup-Threshold)
-=======
 [Types of Threshold](Types-of-Threshold)
 * [List View Threshold](The-List-View-Threshold)
 * [List View Lookup Threshold](The-List-View-Lookup-Threshold)
->>>>>>> Stashed changes
 
 [What is a list view and how to deal with the list view threshold OOTB](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/What-is-a-list-view-and-how-to-deal-with-the-list-view-threshold-OOTB)
 
