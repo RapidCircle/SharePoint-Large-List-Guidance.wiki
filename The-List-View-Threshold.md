@@ -1,0 +1,48 @@
+## List View Threshold (LVT)
+An LVT is the most common type of threshold, preventing List and Document Library views from displaying items matching its definition. In other words, the view is empty except for the following universally disliked error message:
+
+*"This view cannot be displayed because it exceeds the list view threshold (5000 items) enforced by the administrator."**
+
+**Important:**
+An LVT error will only impact Lists and Document Libraries that contain more than 5,000 items. One important note, items that have been deleted from a list/library but **remain** in the recycle bin continiue to be counted toward this threshold.
+
+### What causes an LVT? 
+A LVT occurs when SharePoint has to perform a query that needs to:
+* Evaluate more than 5,000 items to determine if they match OR
+* Returns a total of more than 5,000 items. 
+
+To make this clearer, lets work through some examples, via a ficticious Document Library called "Project Documents", configured as follows:
+* Contains 18,000 documents, spread equally across the root folder and 3 customer subfolders
+* The documents are owned by 6 people, including yourself.
+* There is a priority field (1-10), Classification (3), Language (7) and Business (5)
+
+Now lets look at Views that might be created in this document library, and then determine if they will be subject to an LVT or not:
+
+* View 1: Sort by Modified Date, descending, item limit restricted to 100. 
+  * Subject to LVT: All items have to be evaluated to determine the order they should be shown. 
+* View 2: View documents for a specific customer, grouped by Priority.
+  * May be Subject to LVT: Where a folder contains < 5,000 items, you will not hit a LVT, and be able to group by Priority. Where a folder has >5,000 you will be subject to the LVT.
+* View 3: Show only documents where I’m an Author or Editor. 
+  * Subject to LVT: All items have to be evaluated to check Author or Editor, more than 5,000 in result set. 
+* Advanced View 4: Advanced View 4: Where Language is Dutch, and Classification is Most Confidential. 
+  * Subject to LVT: All items have to be evaluated to check author, more than 5,000 in result set. 
+
+
+### LVT Error Messages
+This is not the only error message associated with an LVT violation, collected below are some of the other messages that indicate you are hitting this threshold:
+
+1. This notification is a warning that the current view doesn't contain all items meeting the view criteria. You'll see this when:
+    * Accessing a List or Library view that has resulted in a query that needs to evaluate more than 5,000 items or documents, and 
+    * Is on a site with the “Metadata Navigation and Filtering” feature enabled, and 
+    * You have specified a “Navigation Hierarchy” or “Key Filter” via the “Metadata Navigation Settings” at the List level.
+![Error Notification 1](https://github.com/RapidCircle/Large-List-First-Aid-Kit/blob/master/Screenshots/error_notification_1.png)
+
+2. This notification appears when trying to sort or filter a List or Document Library view by clicking on the column label in the view header. It indicates that this operation would result in a query that needs to evaluate more than 5,000 items or documents. 
+![Error Notification 2](https://github.com/RapidCircle/Large-List-First-Aid-Kit/blob/master/Screenshots/error_notification_2.png)
+
+3. This notification appears in the “List Settings” page, and displays the number of items in the current List or Library. It indicates that your list is now subject to the List View Threshold restrictions, and that those may impact views and other List or Library operations. 
+![Error Notification 3](https://github.com/RapidCircle/Large-List-First-Aid-Kit/blob/master/Screenshots/error_notification_3.png)
+
+Important: Having more than 5,000 items in a List or Library **doesn’t** mean you **will** run into a threshold, that will depend on the configuration of the views you require, and the operations you perform.
+
+**It wasn't really your Administrator, it was someone far, far, away in the depths of the Redmond campus.*
