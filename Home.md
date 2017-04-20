@@ -1,6 +1,10 @@
-SharePoint places restrictions on the use of lists and libraries containing more than 5,000 items or documents. This is called the List View Threshold (LVT). It does this to protect the overall service, preventing the execution of expensive operations that could adversely affect performance.
+<a href="http://www.rapidcircle.com"><img src="https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/logo.png" alt="Rapid Circle" style="width: 100px;"/></a>
 
-## Why is 5,000 such a magic number?
-To minimize database contention, SQL Server often uses row-level locking as a strategy to ensure accurate updates without adversely impacting other users who are accessing other rows. However, if a read or write database operation, such as a query, causes more than 5,000 rows to be locked at once, then it's more efficient for SQL Server to temporarily escalate the lock to the entire table until the database operation is completed. Note that the actual number is not always 5,000, and can vary depending on your site, the amount of activity in the database, and your site's configuration. When this lock escalation occurs, it prevents other users from accessing the table. If this happens too often, then users will experience a degradation of system performance. Therefore, thresholds and limits are essential to help minimize the impact of resource-intensive database operations and balance the needs of all users.
+## Working with Large Lists ##
+By default, SharePoint places restrictions on the use of lists and libraries that contain more than 5,000 items or documents ("large lists"). It does this through enforced thresholds, that are designed to protect the overall service, by preventing the execution of expensive backend queries. 
 
-Credits : Robert Tucker
+These thresholds have been in place since the release of SharePoint 2010, and while it's been possible for administrators of on-prem farms to (a) adjust these thresholds, or (b) implement a daily windows where these thresholds are not applied (sometimes called a "Happy Hour"), this is not possible on Office 365.
+
+This documentation, published here by Rapid Circle, provides a detailed look at these thresholds, their functional impact, and provides advice and guidance for working within the contraints they place on SharePoint solutions. 
+
+*Special thanks to Robert Tucker, and the authors of the many blogs, discussions and posts that have informed the information presented here.*
