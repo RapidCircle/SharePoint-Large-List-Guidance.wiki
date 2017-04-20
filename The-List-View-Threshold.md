@@ -35,13 +35,13 @@ This is not the only error message associated with an LVT violation, collected b
     * Accessing a List or Library view that has resulted in a query that needs to evaluate more than 5,000 items or documents, and 
     * Is on a site with the “Metadata Navigation and Filtering” feature enabled, and 
     * You have specified a “Navigation Hierarchy” or “Key Filter” via the “Metadata Navigation Settings” at the List level.
-![Error Notification 1](/Screenshots/error_notification_1.png)
+![Error Notification 1](../../Screenshots/error_notification_1.png)
 
 2. This notification appears when trying to sort or filter a List or Document Library view by clicking on the column label in the view header. It indicates that this operation would result in a query that needs to evaluate more than 5,000 items or documents. 
-![Error Notification 2](/Screenshots/error_notification_2.png)
+![Error Notification 2](../../Screenshots/error_notification_2.png)
 
 3. This notification appears in the “List Settings” page, and displays the number of items in the current List or Library. It indicates that your list is now subject to the List View Threshold restrictions, and that those may impact views and other List or Library operations. 
-![Error Notification 3](/Screenshots/error_notification_3.png)
+![Error Notification 3](../../Screenshots/error_notification_3.png)
 
 Important: Having more than 5,000 items in a List or Library **doesn’t** mean you **will** run into a threshold, that will depend on the configuration of the views you require, and the operations you perform.
 
