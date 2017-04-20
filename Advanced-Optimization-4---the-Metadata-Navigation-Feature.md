@@ -8,4 +8,4 @@
 * It can only automatically manage indexes for you on lists with < 5,000 items. Above that and you will have to create the compound indexes yourself. 
 * Fall back queries will only take effect after you have enabled the feature on the list by configuring either a “Navigation Hierarchies” or a “Key Filter”. 
 * You may need to activate the feature on your Site first   
-![Managed Navigation And Filter Feature](https://github.com/RapidCircle/Large-List-First-Aid-Kit/blob/master/Screenshots/managed_navigation_and_filtering_feature.png)
+![Managed Navigation And Filter Feature](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/managed_navigation_and_filtering_feature.png)

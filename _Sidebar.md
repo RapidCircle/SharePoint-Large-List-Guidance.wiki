@@ -1,29 +1,29 @@
 # Table Of Contents
-[Home](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki)
+[Home](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki)
 
-[How Do I Know If I’ll Require This?](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/How-do-I-know-if-I%E2%80%99ll-require-this-library)
+[How Do I Know If I’ll Require This?](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/How-do-I-know-if-I%E2%80%99ll-require-this-library)
 
-[List View Lookup Threshold](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/List-View-Lookup-Threshold)
+[List View Lookup Threshold](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/List-View-Lookup-Threshold)
 
-[What is a list view and how to deal with the list view threshold OOTB](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/What-is-a-list-view-and-how-to-deal-with-the-list-view-threshold-OOTB) 
+[What is a list view and how to deal with the list view threshold OOTB](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/What-is-a-list-view-and-how-to-deal-with-the-list-view-threshold-OOTB)
 
-[My Document Library or List works,but how can I find my content](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/My-Document-Library-or-List-works,-but-how-can-I-find-my-content)
+[My Document Library or List works,but how can I find my content](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/My-Document-Library-or-List-works,-but-how-can-I-find-my-content)
 
 ## Example
-[Example Introduction](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Example-Introduction)
+[Example Introduction](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Example-Introduction)
 
-[Examples of views you can create with Column Indexes](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Examples-of-views-you-can-create-with-Column-Indexes)
+[Examples of views you can create with Column Indexes](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Examples-of-views-you-can-create-with-Column-Indexes)
 
 ## Optimizations to Avoid List View Threshold
-[Move Documents into Folders](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Optimization-1---Move-Documents-into-Folders)
+[Move Documents into Folders](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimization-1---Move-Documents-into-Folders)
 
-[Column Indexing](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Optimization-2---Column-Indexing)
+[Column Indexing](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimization-2---Column-Indexing)
 
-[Connected Web Parts](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Advanced-Optimization-3---Connected-Web-Parts)
+[Connected Web Parts](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimization-3---Connected-Web-Parts)
 
-[Metadata Navigation Feature](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Advanced-Optimization-4---the-Metadata-Navigation-Feature)
+[Metadata Navigation Feature](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimization-4---the-Metadata-Navigation-Feature)
 
-[The Content Organizer](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Advanced-Optimization-5---The-Content-Organizer)
+[The Content Organizer](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimization-5---The-Content-Organizer)
 
-## Miscellaneous 
-[Miscellaneous](https://github.com/RapidCircle/Large-List-First-Aid-Kit/wiki/Miscellaneous)
+## Miscellaneous
+[Miscellaneous](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Miscellaneous)
