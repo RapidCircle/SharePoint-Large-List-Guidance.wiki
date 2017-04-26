@@ -4,8 +4,11 @@
 [Types of Threshold](Types-of-Threshold) X
 * [List View Threshold (LVT)](The-List-View-Threshold-(LVT) X
 * [List View Lookup Threshold (LVLT)](The-List-View-Lookup-Threshold-(LVLT)) X
+
 [Quickest Way to get Access to your Documents](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Quickest-Way-To-Get-Access-To-Your-Documents)
+
 [Why is 5,000 such a Magic Number?](Why-Is-5000-Such-A-Magic-Number?)
+
 [Avoiding List View Thresholds] (Avoding-List-View-Thresholds)
 * [Optimisation 1: Moving Documents into Folders](Optimization-1:-Move-Documents-into-Folders)
 * [Optimisation 2: Column Indexing](Optimization-2:-Column-Indexing)
