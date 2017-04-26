@@ -1,9 +1,9 @@
 # Table Of Contents
 [Home](Home)
 
-[Types of Threshold](Types-of-Threshold)
-* [List View Threshold](The-List-View-Threshold)
-* [List View Lookup Threshold](The-List-View-Lookup-Threshold)
+[Types of Threshold](Types-of-Threshold.md) X
+* [List View Threshold](The-List-View-Threshold-(LVT).md) X
+* [List View Lookup Threshold](The-List-View-Lookup-Threshold-(LVLT).md) X
 
 [What is a list view and how to deal with the list view threshold OOTB](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/What-is-a-list-view-and-how-to-deal-with-the-list-view-threshold-OOTB)
 
