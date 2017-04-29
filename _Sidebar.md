@@ -13,10 +13,10 @@
 
 [Avoiding List View Thresholds](Avoiding-List-View-Thresholds)
 * [Optimisation 1: Moving Documents into Folders](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimisation-1:-Move-Documents-into-Folders)
-* [Optimisation 2: Column Indexing](Optimisation-2:-Column-Indexing)
-* [Advanced Optimisation 3: Connected Web Parts](Advanced-Optimisation-3:-Connected-Web-Parts)
-* [Advanced Optimisation 4: Metadata Navigation Feature](Advanced-Optimisation-4:-the-Metadata-Navigation-Feature)
-* [Advanced Optimisation 5: Content Organiser](Advanced-Optimisation-5:-The-Content-Organiser)
+* [Optimisation 2: Column Indexing](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimisation-2:-Column-Indexing)
+* [Advanced Optimisation 3: Connected Web Parts](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimisation-3:-Connected-Web-Parts)
+* [Advanced Optimisation 4: Metadata Navigation Feature](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimisation-4:-the-Metadata-Navigation-Feature)
+* [Advanced Optimisation 5: Content Organiser](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Advanced-Optimisation-5:-The-Content-Organiser)
 
 [Examples](Examples)
 
