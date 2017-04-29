@@ -13,27 +13,7 @@ A LVT occurs when SharePoint has to perform a query that needs to:
 3. Unless the Views is configured to "Show all items without folders", the 5,000 limit is applied per folder. So, if you never have more than 5,000 items in sa single folder, and the view is configured to "Show items within folders", then you will not hit an LVT.
 4. Clicking on the heading in a List View the same as performing a query, and will therefore trigger LVT restrictions. 
 
-### Examples
-To make this clearer, lets work through some examples, via a ficticious Document Library called "Project Documents", configured as follows:
-* Contains 18,000 documents, spread equally across the root folder and 3 customer subfolders
-* The documents are owned by 6 people, including yourself.
-* There is a priority field (1-10), Classification (3), Language (7) and Business (5)
-
-Now lets look at Views that might be created in this document library, and then determine if they will be subject to an LVT or not:
-
-* View 1: Sort by Modified Date, descending, item limit restricted to 100. 
-  * Subject to LVT: All items have to be evaluated to determine the order they should be shown.
-   
-* View 2: View documents for a specific customer, grouped by Priority.
-  * May be Subject to LVT: Where a folder contains < 5,000 items, you will not hit a LVT, and be able to group by Priority. Where a folder has >5,000 you will be subject to the LVT.
-
-* View 3: Show only documents where I’m an Author or Editor. 
-  * Subject to LVT: All items have to be evaluated to check Author or Editor, more than 5,000 in result set.
-   
-* Advanced View 4: Advanced View 4: Where Language is Dutch, and Classification is Most Confidential. 
-  * Subject to LVT: All items have to be evaluated to check author, more than 5,000 in result set. 
-
-For details on how to work around these LVT's, see [Examples](Examples)
+For more details, and to understand th issue better, see [Examples](Examples)
 
 ### LVT Error Messages
 There are a number of error messages associated with an LVT violation, collected below are some of the more common ones:

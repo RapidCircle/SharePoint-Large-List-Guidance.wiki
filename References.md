@@ -4,4 +4,3 @@
 * SharePoint Online Boundaries and Limits. [Link](https://support.office.com/en-us/article/SharePoint-Online-software-boundaries-and-limits-8f34ff47-b749-408b-abc0-b605e1f6d498).
 * SharePoint 2013 Boundaries and limits (referenced in above for more details). [Link](https://technet.microsoft.com/library/Cc262787.aspx?f=255&MSPPError=-2147217396)
 * Guidance on the Threshold Limits and why they are important. [Link](https://blogs.technet.microsoft.com/quentin/2014/07/15/the-list-view-threshold-stop-dont-change-it/)
-* 

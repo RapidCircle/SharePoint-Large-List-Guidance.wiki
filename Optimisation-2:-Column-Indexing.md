@@ -2,7 +2,7 @@ Column Indexing is the most important, and useful technique, for overcoming an L
 
 Creating a new column index is straight forward, with the following document providing guidance: [Link](https://support.office.com/en-us/article/Manage-large-lists-and-libraries-in-Office-365-b4038448-ec0e-49b7-b853-679d3d8fb784?ui=en-US&rs=en-US&ad=US)
 
-##Things to know:
+## Things to know:
 * You can create a maximium of 20 Indexed Columns in any single SharePoint List/library. 
 * Not all column types can be indexed:
  * Supported Column Types: Single line of text, Choice (single value), Number, Currency, Date and Time, Person or Group (single value), Managed Metadata, Yes/No, Lookup*
