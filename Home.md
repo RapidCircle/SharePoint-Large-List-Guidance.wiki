@@ -7,4 +7,6 @@ These thresholds have been in place since the release of SharePoint 2010, and wh
 
 This documentation, published by Rapid Circle, provides a detailed look at these thresholds, their functional impact, and provides advice and guidance for working within the contraints they place on SharePoint solutions.
 
-*Special thanks to Robert Tucker, and the authors of the many blogs, discussions and posts that have informed the information presented here.*
+*Special thanks to Robert Tucker and Tanmay Dharmaraj and the authors of the many blogs, discussions and posts that have informed the information presented here.*
+
+Daniel McPherson (daniel.mcpherson@rapidcircle.com)
