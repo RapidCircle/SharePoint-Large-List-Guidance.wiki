@@ -12,7 +12,7 @@
 [When is 5,000 items not 5,000 Items?](When-is-5000-items-not-5000-Items?)
 
 [Avoiding List View Thresholds](Avoiding-List-View-Thresholds)
-* [Optimisation 1: Moving Documents into Folders](Optimisation-1:-Move-Documents-into-Folders)
+* [Optimisation 1: Moving Documents into Folders](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimisation-1:-Move-Documents-into-Folders)
 * [Optimisation 2: Column Indexing](Optimisation-2:-Column-Indexing)
 * [Advanced Optimisation 3: Connected Web Parts](Advanced-Optimisation-3:-Connected-Web-Parts)
 * [Advanced Optimisation 4: Metadata Navigation Feature](Advanced-Optimisation-4:-the-Metadata-Navigation-Feature)
