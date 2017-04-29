@@ -1,16 +1,19 @@
 An LVT is the most common type of threshold, and it prevents List and Document Library views from displaying items matching its definition. In other words, the view is empty except for the following universally disliked error message:
 
-**"This view cannot be displayed because it exceeds the list view threshold (5000 items) enforced by the administrator."*
-
-1. An LVT error will only impact Lists and Document Libraries that contain more than 5,000 items. 
-2. Items that have been deleted from a list/library but **remain** in the recycle bin continiue to be counted toward this threshold.
-3. Unless the Views is configured to "Show all items without folders", the 5,000 limit is applied per folder. So, if you never have more than 5,000 items in sa single folder, and the view is configured to "Show items within folders", then you will not hit an LVT. 
+**"This view cannot be displayed because it exceeds the list view threshold (5000 items) enforced by the administrator."* 
 
 ### What causes an LVT? 
 A LVT occurs when SharePoint has to perform a query that needs to:
 * Evaluate more than 5,000 items to determine if they match OR
 * Returns a total of more than 5,000 items. 
 
+### Things to know:
+1. An LVT error will only impact Lists and Document Libraries that contain more than 5,000 items. 
+2. Items that have been deleted, and remain in the Recycle Bin, are still evaluated as part of any view, and are therefore counted against the 5,000 items. To put it another way, for the purposes of the LVT, they are not deleted.
+3. Unless the Views is configured to "Show all items without folders", the 5,000 limit is applied per folder. So, if you never have more than 5,000 items in sa single folder, and the view is configured to "Show items within folders", then you will not hit an LVT.
+4. Clicking on the heading in a List View the same as performing a query, and will therefore trigger LVT restrictions. 
+
+### Examples
 To make this clearer, lets work through some examples, via a ficticious Document Library called "Project Documents", configured as follows:
 * Contains 18,000 documents, spread equally across the root folder and 3 customer subfolders
 * The documents are owned by 6 people, including yourself.
@@ -29,6 +32,8 @@ Now lets look at Views that might be created in this document library, and then 
    
 * Advanced View 4: Advanced View 4: Where Language is Dutch, and Classification is Most Confidential. 
   * Subject to LVT: All items have to be evaluated to check author, more than 5,000 in result set. 
+
+For details on how to work around these LVT's, see [Examples](Examples)
 
 ### LVT Error Messages
 There are a number of error messages associated with an LVT violation, collected below are some of the more common ones:

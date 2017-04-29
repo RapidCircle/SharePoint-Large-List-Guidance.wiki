@@ -18,7 +18,7 @@ First, try accessing your Document Library/List using another view. The standard
 
 ## Lists
 1. From the Ribbon, click on “Create View”:
-    ![Create View](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/create view list.png)
+    ![Create View](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/create_view_list.png)
 2. Select “Standard View”: 
     ![Standard View](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/standard_view.png)
 3. Give your view a name, optionally make it the default, and select the columns you wans to show. 
@@ -29,3 +29,13 @@ First, try accessing your Document Library/List using another view. The standard
   * Scroll to the “Folders” section and select   
     ![Folder options](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/view_folder_options.png)
 5. Then click “OK” to save the view, and see all your Items.
+
+## Finding a document when filtering is blocked by a threshold
+The steps described above will get your Lists/Libraries accessible again, but you aren’t going to find your Document or List Item, by paging through thousands of Documents or List Items. Unfortunately, you will still hit the LVT when you attempt to Filter or Sort items using the View headers. 
+
+This is where Search comes in, via the inline search box:     
+![Inline Search Box](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/blob/master/Screenshots/list_search_box.png)   
+
+Search is not subject to the restrictions thresholds place on you, and it becomes a very quick and easy way to find what you are looking for. 
+ 
+**Note:** If your search term returns more than 500 items you will get no results. Be as precise as possible. 
