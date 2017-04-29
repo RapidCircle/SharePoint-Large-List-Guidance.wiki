@@ -7,9 +7,9 @@
 
 [Quickest Way to get Access to your Documents](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Quickest-Way-To-Get-Access-To-Your-Documents)
 
-[Why is 5,000 such a Magic Number?](Why-Is-5000-Such-A-Magic-Number?)
+[Why is 5,000 such a Magic Number?](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Why-Is-5000-Such-A-Magic-Number%3F)
 
-[When is 5,000 items not 5,000 Items?](When-is-5000-items-not-5000-Items?)
+[When is 5,000 items not 5,000 Items?](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/When-is-5000-items-not-5000-Items)
 
 [Avoiding List View Thresholds](Avoiding-List-View-Thresholds)
 * [Optimisation 1: Moving Documents into Folders](https://github.com/RapidCircle/SharePoint-Large-List-Guidance/wiki/Optimisation-1:-Move-Documents-into-Folders)
